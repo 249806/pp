@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101410">
+  <title>尘线｜第七前哨</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <main id="app">
+    <canvas id="world" aria-label="第一人称游戏画面"></canvas>
+    <div id="shade"></div><div id="hurt"></div>
+    <div id="hud" hidden>
+      <div class="top left"><span class="tag"><i></i> OUTPOST 07</span><div id="objective"></div><div id="status" role="status"></div></div>
+      <div id="compass"></div>
+      <div class="top right"><canvas id="radar" width="156" height="156" aria-label="战术地图"></canvas><div id="zone"></div></div>
+      <div id="reticle"><b></b><b></b><b></b><b></b></div>
+      <div class="bottom left"><span class="micro">VITALS / 生命</span><strong id="hp">100</strong><div class="meter"><i id="hpBar"></i></div></div>
+      <div class="bottom right"><span class="micro">CARBINE / 卡宾枪</span><strong id="ammo">24</strong><span id="reserve"></span><div id="weaponState"></div></div>
+      <button id="pause" aria-label="暂停">Ⅱ</button>
+      <div id="touch"><div id="look" aria-label="滑动转动视角"></div><div id="stick" aria-label="移动摇杆"><i></i></div><div class="actions"><button id="reload">换弹</button><button id="fire">开火</button></div></div>
+    </div>
+    <section id="overlay" aria-labelledby="title">
+      <div class="brief">
+        <div class="eyebrow"><i></i> FIELD OPERATIONS <span> // </span> 07</div>
+        <h1 id="title">尘线<span>·</span>第七前哨</h1>
+        <p id="detail">穿过废弃前哨，在警戒区收缩前回收两枚信标，再赶到橙色撤离点。</p>
+        <button id="start">进入战区 <span>↗</span></button>
+        <label class="setting" for="quality">画质 <select id="quality"><option value="auto">自动</option><option value="low">流畅</option><option value="high">清晰</option></select></label>
+        <p class="hint desktop">WASD 移动 · 鼠标瞄准 · 左键开火 · R 换弹 · Esc 暂停</p>
+        <p class="hint mobile">左手摇杆移动 · 右侧滑动瞄准 · 按住开火可同时拖动瞄准</p>
+        <p class="micro footer">单人 · 3D 网页射击 · 无需安装</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
